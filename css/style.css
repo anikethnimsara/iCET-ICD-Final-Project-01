@@ -1,0 +1,110 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #fff8ef;
+    color: #30231d;
+    line-height: 1.5
+}
+
+header {
+    background: #2d1d18;
+    color: white;
+    padding: 16px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px
+}
+
+.logo {
+    background: #f47732;
+    color: white;
+    width: 46px;
+    height: 46px;
+    border-radius: 14px;
+    display: grid;
+    place-items: center;
+    font-weight: bold
+}
+
+.brand h1 {
+    font-size: 22px
+}
+
+.brand p {
+    color: #f7b58e;
+    font-size: 10px;
+    letter-spacing: 2px
+}
+
+nav {
+    display: flex;
+    gap: 22px;
+    flex-wrap: wrap
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px
+}
+
+nav a:hover {
+    color: #ff9b5e
+}
+
+.layout {
+    width: 88%;
+    max-width: 1200px;
+    margin: 28px auto 60px
+}
+
+.dashboard {
+    background: #f47732;
+    color: white;
+    border-radius: 22px;
+    padding: 35px 42px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between
+}
+
+.about {
+    color: #d9682d;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 2px
+}
+
+.dashboard .about {
+    color: #ffe1ce
+}
+
+.dashboard h2 {
+    font-size: clamp(26px, 4vw, 42px);
+    margin: 7px 0
+}
+
+.dashboard-mark {
+    font-size: 85px
+}
+
+.section {
+    margin-top: 48px;
+    scroll-margin-top: 20px
+}
